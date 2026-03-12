@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Window Cleaning Services — CrystalClear, Austin TX</title>
+<link rel="icon" href="favicon.png"/>
+<link rel="stylesheet" href="style.css"/>
+<style>
+.srv-hero { background:#e8eaef; padding:70px 0 50px; overflow:hidden; }
+.srv-hero-grid { display:grid; grid-template-columns:1fr 1fr; gap:40px; align-items:center; }
+.srv-h1 { font-family:'Candal',serif; font-size:3.2rem; color:#1a1a2a; line-height:1.1; margin-bottom:20px; }
+.srv-sub { font-size:1rem; color:#505060; max-width:340px; line-height:1.75; margin-bottom:30px; }
+
+/* Icon blob area */
+.srv-icon-area { position:relative; height:280px; }
+.srv-icon-bg { position:absolute; right:-20px; top:-10px; width:320px; height:320px; border-radius:50%; background:radial-gradient(ellipse at 50% 46%,rgba(255,255,255,.97) 44%,rgba(200,208,235,.45) 100%); filter:blur(1.5px); }
+.srv-icon { position:absolute; display:flex; flex-direction:column; align-items:center; z-index:3; }
+.srv-icon-c { border-radius:50%; display:flex; align-items:center; justify-content:center; }
+.srv-icon-lbl { font-size:.72rem; color:#505060; margin-top:5px; text-align:center; }
+
+/* Features row */
+.feats { background:#e8eaef; padding:30px 0 70px; }
+.feats-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:48px; }
+.feat-ic { width:52px; height:52px; border-radius:50%; display:flex; align-items:center; justify-content:center; margin-bottom:16px; }
+.feat-t { font-family:'Poppins',sans-serif; font-weight:700; font-size:.95rem; color:#1a1a2a; margin-bottom:9px; }
+.feat-b { font-size:.95rem; color:#505060; line-height:1.75; }
+
+/* Alternating service rows */
+.srv-row { padding:70px 0; }
+.srv-row:nth-child(odd)  { background:#e8eaef; }
+.srv-row:nth-child(even) { background:#e0e3eb; }
+.srv-row-grid { display:grid; grid-template-columns:1fr 1fr; gap:60px; align-items:center; }
+.srv-img-wrap { width:300px; height:300px; border-radius:50%; overflow:hidden; box-shadow:0 10px 40px rgba(0,0,0,.13); margin:0 auto; }
+.srv-img-wrap img { width:100%; height:100%; object-fit:cover; display:block; }
+.srv-row-h2 { font-family:'Candal',serif; font-size:2.4rem; color:#1a1a2a; margin-bottom:16px; line-height:1.2; }
+.srv-row-p { font-size:1rem; color:#505060; line-height:1.75; margin-bottom:16px; }
+.srv-bullets { list-style:none; margin-bottom:28px; display:flex; flex-direction:column; gap:6px; }
+.srv-bullets li { font-size:.95rem; color:#505060; display:flex; align-items:flex-start; gap:8px; }
+.srv-bullets li::before { content:"›"; color:#6868c0; margin-top:1px; font-size:1.1rem; }
+
+/* CTA */
+.srv-cta { background:#e8eaef; padding:80px 0; text-align:center; }
+.srv-cta-h2 { font-family:'Candal',serif; font-size:2.8rem; color:#1a1a2a; margin-bottom:16px; }
+.srv-cta-p { font-size:1rem; color:#505060; max-width:500px; margin:0 auto 34px; line-height:1.75; }
+
+@media(max-width:767px){
+  .srv-hero-grid { grid-template-columns:1fr; }
+  .srv-icon-area { display:none; }
+  .srv-h1 { font-size:2.2rem; }
+  .feats-grid { grid-template-columns:1fr; gap:28px; }
+  .srv-row-grid { grid-template-columns:1fr; }
+  .srv-img-wrap { width:220px; height:220px; }
+}
+</style>
+</head>
+<body>
+<header id="site-header"></header>
+
+<section class="srv-hero">
+<div class="container">
+<div class="srv-hero-grid">
+  <div>
+    <h1 class="srv-h1">Window<br>Services</h1>
+    <p class="srv-sub">Professional window cleaning solutions for homes and businesses throughout the Austin area.</p>
+    <a href="contact.html" class="btn-gold">Get a Free Estimate</a>
+  </div>
+  <div class="srv-icon-area">
+    <div class="srv-icon-bg"></div>
+    <div class="srv-icon" style="top:25px;left:15px;">
+      <div class="srv-icon-c blob-blue" style="width:76px;height:76px;">
+        <svg width="32" height="32" fill="none" stroke="white" stroke-width="1.9" viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+      </div>
+      <span class="srv-icon-lbl">Residential</span>
+    </div>
+    <div class="srv-icon" style="top:15px;right:55px;">
+      <div class="srv-icon-c blob-pink" style="width:66px;height:66px;">
+        <svg width="28" height="28" fill="none" stroke="white" stroke-width="1.9" viewBox="0 0 24 24"><rect x="4" y="2" width="16" height="20" rx="1"/></svg>
+      </div>
+      <span class="srv-icon-lbl">High-Rise</span>
+    </div>
+    <div class="srv-icon" style="bottom:50px;right:85px;">
+      <div class="srv-icon-c blob-orange" style="width:72px;height:72px;">
+        <svg width="30" height="30" fill="none" stroke="white" stroke-width="1.9" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="18" rx="2"/><line x1="8" y1="3" x2="8" y2="21"/><line x1="16" y1="3" x2="16" y2="21"/></svg>
+      </div>
+      <span class="srv-icon-lbl">Commercial</span>
+    </div>
+  </div>
+</div>
+</div>
+</section>
+
+<section class="feats">
+<div class="container">
+<div class="feats-grid">
+  <div>
+    <div class="feat-ic blob-pink"><svg width="24" height="24" fill="none" stroke="white" stroke-width="2.2" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div>
+    <p class="feat-t">Experienced Staff</p>
+    <p class="feat-b">Trained technicians using professional-grade tools and purified water systems for streak-free results.</p>
+  </div>
+  <div>
+    <div class="feat-ic blob-green"><svg width="24" height="24" fill="none" stroke="white" stroke-width="2.2" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>
+    <p class="feat-t">Fast Service</p>
+    <p class="feat-b">Efficient work that minimizes disruption to your home or business while delivering thorough results.</p>
+  </div>
+  <div>
+    <div class="feat-ic blob-purple"><svg width="24" height="24" fill="none" stroke="white" stroke-width="2.2" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+    <p class="feat-t">Licensed &amp; Insured</p>
+    <p class="feat-b">Fully insured and bonded with OSHA safety compliance and ladder safety training.</p>
+  </div>
+</div>
+</div>
+</section>
+
+<!-- SERVICE ROWS -->
+<section class="srv-row" id="residential">
+<div class="container">
+<div class="srv-row-grid">
+  <div><div class="srv-img-wrap"><img src="images/s1.jpg" alt="Residential Window Cleaning"/></div></div>
+  <div>
+    <h2 class="srv-row-h2">Residential Window Cleaning</h2>
+    <p class="srv-row-p">Our residential window cleaning service removes dirt, dust, pollen, and water spots from both interior and exterior glass surfaces. Technicians use professional squeegee techniques and purified water systems to leave windows crystal clear without streaks or residue.</p>
+    <ul class="srv-bullets"><li>Brighter natural light indoors</li><li>Improved home appearance</li><li>Professional streak-free results</li></ul>
+    <a href="contact.html" class="btn-gold">Book Now</a>
+  </div>
+</div>
+</div>
+</section>
+
+<section class="srv-row" id="commercial">
+<div class="container">
+<div class="srv-row-grid">
+  <div>
+    <h2 class="srv-row-h2">Commercial Window Cleaning</h2>
+    <p class="srv-row-p">Our commercial window cleaning service helps businesses maintain clean storefronts and office windows. The team works around business hours to minimize disruption and uses safe equipment to clean windows on multi-story buildings and retail properties.</p>
+    <ul class="srv-bullets"><li>Better first impression for customers</li><li>Clear and professional storefront appearance</li><li>Flexible cleaning schedules</li></ul>
+    <a href="contact.html" class="btn-gold">Book Now</a>
+  </div>
+  <div><div class="srv-img-wrap"><img src="images/s2.jpg" alt="Commercial Window Cleaning"/></div></div>
+</div>
+</div>
+</section>
+
+<section class="srv-row" id="highrise">
+<div class="container">
+<div class="srv-row-grid">
+  <div><div class="srv-img-wrap"><img src="images/s5.jpg" alt="High-Rise Window Cleaning"/></div></div>
+  <div>
+    <h2 class="srv-row-h2">High-Rise Window Cleaning</h2>
+    <p class="srv-row-p">Our technicians are trained to safely clean windows on taller buildings using specialized equipment and safety systems. Designed for offices, apartment buildings, and commercial properties requiring elevated access and professional safety procedures.</p>
+    <ul class="srv-bullets"><li>Safe professional cleaning</li><li>Clear windows across all floors</li><li>Maintained building appearance</li></ul>
+    <a href="contact.html" class="btn-gold">Book Now</a>
+  </div>
+</div>
+</div>
+</section>
+
+<section class="srv-row" id="screens">
+<div class="container">
+<div class="srv-row-grid">
+  <div>
+    <h2 class="srv-row-h2">Window Screen Cleaning</h2>
+    <p class="srv-row-p">Window screens often trap dust, pollen, and debris that reduce airflow and make windows look dirty. Our technicians remove screens, gently wash them with specialized tools, and reinstall them once they are clean and dry.</p>
+    <ul class="srv-bullets"><li>Improved airflow indoors</li><li>Cleaner window appearance</li><li>Longer screen lifespan</li></ul>
+    <a href="contact.html" class="btn-gold">Book Now</a>
+  </div>
+  <div><div class="srv-img-wrap"><img src="images/s4.jpg" alt="Window Screen Cleaning"/></div></div>
+</div>
+</div>
+</section>
+
+<section class="srv-row" id="tracks">
+<div class="container">
+<div class="srv-row-grid">
+  <div><div class="srv-img-wrap"><img src="images/s6.jpg" alt="Window Track and Frame Cleaning"/></div></div>
+  <div>
+    <h2 class="srv-row-h2">Window Track &amp; Frame Cleaning</h2>
+    <p class="srv-row-p">Over time, window tracks collect dust, dirt, and debris that affect window operation and appearance. This service includes vacuuming, wiping, and cleaning window tracks and frames to restore smooth operation and cleanliness.</p>
+    <ul class="srv-bullets"><li>Smoother window operation</li><li>Cleaner window frames</li><li>Reduced dust buildup indoors</li></ul>
+    <a href="contact.html" class="btn-gold">Book Now</a>
+  </div>
+</div>
+</div>
+</section>
+
+<section class="srv-row" id="hardwater">
+<div class="container">
+<div class="srv-row-grid">
+  <div>
+    <h2 class="srv-row-h2">Hard Water Stain Removal</h2>
+    <p class="srv-row-p">Hard water and mineral deposits can permanently mark window glass if not treated properly. Our technicians use specialized cleaning solutions and polishing techniques to remove stubborn stains and restore clear glass surfaces.</p>
+    <ul class="srv-bullets"><li>Clearer glass surfaces</li><li>Improved window appearance</li><li>Longer glass lifespan</li></ul>
+    <a href="contact.html" class="btn-gold">Book Now</a>
+  </div>
+  <div><div class="srv-img-wrap"><img src="images/s3.jpg" alt="Hard Water Stain Removal"/></div></div>
+</div>
+</div>
+</section>
+
+<section class="srv-cta">
+  <div class="container" style="max-width:600px;">
+    <h2 class="srv-cta-h2">Get In Touch</h2>
+    <p class="srv-cta-p">Ready for crystal-clear windows? Reach out for a free quote. Serving Austin and surrounding areas.</p>
+    <a href="contact.html" class="btn-gold">Get a Free Estimate</a>
+  </div>
+</section>
+
+<footer id="site-footer"></footer>
+<div class="phone-bar" id="phone-bar"></div>
+<script src="shared.js"></script>
+<script>injectHeader();injectFooter(true);injectPhoneBar();</script>
+</body>
+</html>

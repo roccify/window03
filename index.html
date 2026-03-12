@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>CrystalClear Window Cleaning — Austin, TX</title>
+<meta name="description" content="Professional streak-free window cleaning for homes and businesses in Austin, TX. Free estimates."/>
+<link rel="icon" href="favicon.png"/>
+<link rel="stylesheet" href="style.css"/>
+<style>
+/* ── HOME-SPECIFIC ───────────────────────────── */
+
+/* HERO */
+.hero { padding: 60px 0 0; background: #e8eaef; }
+.hero-h1 {
+  font-family: 'Candal', serif;
+  font-size: 3.4rem;
+  color: #1a1a2a;
+  text-align: center;
+  margin-bottom: 50px;
+  line-height: 1.1;
+}
+
+/* The blob area: white circle right, icons inside, photos outside */
+.hero-visual {
+  position: relative;
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  height: 460px;
+}
+
+/* Big white glowing blob — sits right-center */
+.hero-white-blob {
+  position: absolute;
+  right: -30px;
+  top: -40px;
+  width: 520px;
+  height: 520px;
+  border-radius: 50%;
+  background: radial-gradient(ellipse at 48% 46%,
+    rgba(255,255,255,.97) 42%,
+    rgba(200,208,235,.5) 100%);
+  filter: blur(1.5px);
+}
+
+/* Service icon blobs — inside the white blob */
+.hero-icon {
+  position: absolute;
+  display: flex; flex-direction: column; align-items: center;
+  z-index: 3;
+}
+.hero-icon-circle {
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+}
+.hero-icon-label {
+  font-family: 'Open Sans', sans-serif;
+  font-size: .72rem; color: #505060; margin-top: 6px; text-align: center;
+}
+
+/* Positions matching original exactly */
+.hero-icon-res  { top: 50px;  right: 340px; }  /* Residential — left side of blob */
+.hero-icon-com  { top: 20px;  right: 130px; }  /* Commercial  — top center */
+.hero-icon-high { top: 45px;  right: 30px;  }  /* High-rise   — top right */
+.hero-icon-scr  { top: 220px; right: 195px; }  /* Screens     — center blob */
+
+/* Left large circle photo */
+.hero-photo-main {
+  position: absolute;
+  left: 0; bottom: 30px;
+  width: 280px; height: 280px;
+  border-radius: 50%; overflow: hidden;
+  box-shadow: 0 10px 40px rgba(0,0,0,.16);
+  z-index: 4;
+}
+.hero-photo-main img { width:100%;height:100%;object-fit:cover; }
+
+/* Right smaller photo — partially outside frame */
+.hero-photo-sec {
+  position: absolute;
+  right: -60px; bottom: 50px;
+  width: 200px; height: 200px;
+  border-radius: 50%; overflow: hidden;
+  box-shadow: 0 8px 30px rgba(0,0,0,.13);
+  z-index: 4;
+}
+.hero-photo-sec img { width:100%;height:100%;object-fit:cover; }
+
+/* Left column: tagline + CTA */
+.hero-text {
+  position: absolute;
+  left: 0; top: 140px;
+  max-width: 270px;
+  z-index: 5;
+}
+.hero-text p {
+  font-family: 'Open Sans', sans-serif;
+  font-size: 1rem; color: #505060; line-height: 1.75;
+  margin-bottom: 28px;
+}
+
+/* ALL SERVICES button section */
+.hero-cta { text-align: center; padding: 50px 0 70px; }
+
+/* FEATURES */
+.features { background: #e8eaef; padding: 0 0 80px; }
+.features-grid {
+  display: grid; grid-template-columns: repeat(3,1fr); gap: 48px;
+}
+.feat-icon {
+  width: 56px; height: 56px; border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  margin-bottom: 18px;
+}
+.feat-title {
+  font-family: 'Poppins', sans-serif; font-weight: 700;
+  font-size: 1rem; color: #1a1a2a; margin-bottom: 10px;
+}
+.feat-body { font-family: 'Open Sans', sans-serif; font-size: .96rem; color: #505060; line-height: 1.75; }
+
+/* QUOTE SECTION */
+.quote-section {
+  background: #e8eaef;
+  padding: 80px 0 0;
+  position: relative; overflow: hidden;
+}
+.quote-inner { max-width: 900px; margin: 0 auto; padding: 0 2rem; text-align: center; position: relative; z-index: 2; }
+.quote-h2 { font-family: 'Candal', serif; font-size: 3rem; color: #1a1a2a; margin-bottom: 18px; }
+.quote-sub { font-family: 'Open Sans', sans-serif; font-size: 1rem; color: #505060; max-width: 520px; margin: 0 auto 36px; line-height: 1.75; }
+
+/* Small pink blob top-right */
+.quote-mini-blob {
+  position: absolute; top: 50px; right: 80px; z-index: 3;
+  display: flex; flex-direction: column; align-items: center;
+}
+.quote-mini-circle {
+  width: 62px; height: 62px; border-radius: 50%;
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+}
+.quote-mini-label { font-family: 'Open Sans', sans-serif; font-size: .5rem; color: white; letter-spacing: .1em; text-transform: uppercase; margin-top: 2px; }
+
+/* Big decorative blobs below call button */
+.quote-blobs {
+  max-width: 1100px; margin: 60px auto 0;
+  padding: 0 2rem;
+  position: relative; height: 260px;
+}
+.blob-windows {
+  position: absolute; left: 0; bottom: 0;
+  width: 210px; height: 210px; border-radius: 50%;
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  z-index: 2;
+}
+.blob-windows-label { font-family: 'Open Sans', sans-serif; font-size: .65rem; color: white; letter-spacing: .2em; text-transform: uppercase; margin-top: 10px; }
+.blob-power {
+  position: absolute; left: 240px; bottom: 30px;
+  width: 130px; height: 130px; border-radius: 50%;
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  z-index: 2;
+}
+.blob-power-label { font-family: 'Open Sans', sans-serif; font-size: .55rem; color: white; letter-spacing: .1em; text-transform: uppercase; margin-top: 5px; text-align: center; line-height: 1.3; }
+
+/* TESTIMONIALS */
+.testimonials { background: #e8eaef; padding: 80px 0; }
+.t-section-h2 { font-family: 'Candal', serif; font-size: 2.8rem; color: #1a1a2a; text-align: center; margin-bottom: 52px; }
+
+/* RESPONSIVE */
+@media (max-width: 1000px) {
+  .hero-visual { height: 380px; }
+  .hero-white-blob { width: 400px; height: 400px; right: -20px; top: -20px; }
+  .hero-photo-main { width: 220px; height: 220px; bottom: 20px; }
+  .hero-photo-sec  { width: 160px; height: 160px; right: -20px; }
+  .hero-icon-res  { right: 270px; }
+  .hero-icon-com  { right: 100px; }
+  .hero-icon-high { right: 10px; }
+  .hero-icon-scr  { right: 140px; }
+  .hero-h1 { font-size: 2.6rem; }
+}
+@media (max-width: 767px) {
+  .hero-visual { height: auto; min-height: 320px; }
+  .hero-h1 { font-size: 2rem; margin-bottom: 30px; }
+  .hero-text { position: static; max-width: 100%; margin-bottom: 30px; }
+  .hero-white-blob { display: none; }
+  .hero-icon-res,.hero-icon-com,.hero-icon-high,.hero-icon-scr { display: none; }
+  .hero-photo-main { position: static; width: 200px; height: 200px; margin: 0 auto 20px; }
+  .hero-photo-sec  { display: none; }
+  .features-grid { grid-template-columns: 1fr; gap: 32px; }
+  .quote-h2 { font-size: 2rem; }
+  .quote-mini-blob { display: none; }
+  .blob-windows { width: 160px; height: 160px; }
+  .blob-power   { width: 100px; height: 100px; left: 175px; }
+}
+</style>
+</head>
+<body>
+
+<header id="site-header"></header>
+
+<!-- ══ HERO ══════════════════════════════════════════════════════════════ -->
+<section class="hero">
+  <div class="container">
+
+    <!-- Big centered title -->
+    <h1 class="hero-h1">CrystalClear Window Cleaning</h1>
+
+    <!-- Visual zone: white blob + icons + photos -->
+    <div class="hero-visual">
+
+      <!-- White glowing blob -->
+      <div class="hero-white-blob"></div>
+
+      <!-- Icon: Residential -->
+      <div class="hero-icon hero-icon-res">
+        <div class="hero-icon-circle blob-pink" style="width:72px;height:72px;">
+          <svg width="30" height="30" fill="none" stroke="white" stroke-width="1.9" viewBox="0 0 24 24">
+            <path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/>
+          </svg>
+        </div>
+        <span class="hero-icon-label">Residential</span>
+      </div>
+
+      <!-- Icon: Commercial -->
+      <div class="hero-icon hero-icon-com">
+        <div class="hero-icon-circle blob-blue" style="width:76px;height:76px;">
+          <svg width="32" height="32" fill="none" stroke="white" stroke-width="1.9" viewBox="0 0 24 24">
+            <rect x="2" y="3" width="20" height="18" rx="2"/><line x1="8" y1="3" x2="8" y2="21"/><line x1="16" y1="3" x2="16" y2="21"/>
+          </svg>
+        </div>
+        <span class="hero-icon-label">Commercial</span>
+      </div>
+
+      <!-- Icon: High-Rise (Recurring in original = green-ish) -->
+      <div class="hero-icon hero-icon-high">
+        <div class="hero-icon-circle blob-olive" style="width:68px;height:68px;">
+          <svg width="28" height="28" fill="none" stroke="white" stroke-width="1.9" viewBox="0 0 24 24">
+            <rect x="4" y="2" width="16" height="20" rx="1"/><line x1="9" y1="2" x2="9" y2="22"/><line x1="15" y1="2" x2="15" y2="22"/>
+          </svg>
+        </div>
+        <span class="hero-icon-label">High-Rise</span>
+      </div>
+
+      <!-- Icon: Screens/Power Washing (orange, center) -->
+      <div class="hero-icon hero-icon-scr">
+        <div class="hero-icon-circle blob-orange" style="width:68px;height:68px;">
+          <svg width="28" height="28" fill="none" stroke="white" stroke-width="1.9" viewBox="0 0 24 24">
+            <rect x="3" y="3" width="18" height="18" rx="1"/>
+            <line x1="3" y1="10" x2="21" y2="10"/><line x1="3" y1="17" x2="21" y2="17"/>
+            <line x1="10" y1="3" x2="10" y2="21"/><line x1="17" y1="3" x2="17" y2="21"/>
+          </svg>
+        </div>
+        <span class="hero-icon-label">Screens</span>
+      </div>
+
+      <!-- Main circular photo: left, large -->
+      <div class="hero-photo-main">
+        <img src="images/hero.jpg" alt="Window cleaning professional"/>
+      </div>
+
+      <!-- Secondary photo: right, smaller, partially clipped -->
+      <div class="hero-photo-sec">
+        <img src="images/s5.jpg" alt="Professional window cleaning tools"/>
+      </div>
+
+      <!-- Text + CTA -->
+      <div class="hero-text">
+        <p>Streak-free professional window cleaning for homes and businesses across Austin and surrounding areas.</p>
+        <a href="contact.html" class="btn-gold">Get a Free Estimate</a>
+      </div>
+
+    </div><!-- /hero-visual -->
+  </div><!-- /container -->
+
+  <!-- ALL SERVICES below -->
+  <div class="hero-cta">
+    <a href="services.html" class="btn-gold">All Services</a>
+  </div>
+</section>
+
+<!-- ══ FEATURES ═══════════════════════════════════════════════════════════ -->
+<section class="features">
+  <div class="container">
+    <div class="features-grid">
+      <div>
+        <div class="feat-icon blob-pink">
+          <svg width="26" height="26" fill="none" stroke="white" stroke-width="2.2" viewBox="0 0 24 24">
+            <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+          </svg>
+        </div>
+        <p class="feat-title">Experienced Staff</p>
+        <p class="feat-body">Our trained technicians use professional-grade tools and purified water systems to deliver streak-free results on every job.</p>
+      </div>
+      <div>
+        <div class="feat-icon blob-green">
+          <svg width="26" height="26" fill="none" stroke="white" stroke-width="2.2" viewBox="0 0 24 24">
+            <polyline points="20 6 9 17 4 12"/>
+          </svg>
+        </div>
+        <p class="feat-title">Fast Service</p>
+        <p class="feat-body">We work efficiently to minimize disruption to your home or business while delivering thorough, high-quality results every time.</p>
+      </div>
+      <div>
+        <div class="feat-icon blob-purple">
+          <svg width="26" height="26" fill="none" stroke="white" stroke-width="2.2" viewBox="0 0 24 24">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+          </svg>
+        </div>
+        <p class="feat-title">Licensed &amp; Insured</p>
+        <p class="feat-body">CrystalClear is fully insured and bonded, with OSHA safety compliance and ladder safety training for every technician.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ QUOTE ══════════════════════════════════════════════════════════════ -->
+<section class="quote-section">
+
+  <!-- Small pink blob top-right -->
+  <div class="quote-mini-blob">
+    <div class="quote-mini-circle blob-pink">
+      <svg width="22" height="22" fill="none" stroke="white" stroke-width="1.8" viewBox="0 0 24 24">
+        <rect x="4" y="2" width="16" height="20" rx="1"/>
+      </svg>
+      <span class="quote-mini-label">Gutters</span>
+    </div>
+  </div>
+
+  <div class="quote-inner">
+    <h2 class="quote-h2">Get An Instant Quote</h2>
+    <p class="quote-sub">Ready for crystal-clear windows? Contact us today and we'll provide a free, no-obligation estimate for your home or business.</p>
+    <a href="tel:+15128432197" class="btn-gold">Call: (512) 843-2197</a>
+  </div>
+
+  <!-- Big decorative blobs -->
+  <div class="quote-blobs container">
+    <div class="blob-windows blob-blue">
+      <svg width="78" height="78" fill="none" stroke="white" stroke-width="1.4" viewBox="0 0 24 24">
+        <rect x="3" y="3" width="18" height="18" rx="2"/>
+        <line x1="12" y1="3" x2="12" y2="21"/>
+        <line x1="3"  y1="12" x2="21" y2="12"/>
+      </svg>
+      <span class="blob-windows-label">Windows</span>
+    </div>
+    <div class="blob-power blob-orange">
+      <svg width="46" height="46" fill="none" stroke="white" stroke-width="1.7" viewBox="0 0 24 24">
+        <rect x="2" y="3" width="20" height="18" rx="2"/>
+        <line x1="8" y1="3" x2="8" y2="21"/>
+        <line x1="16" y1="3" x2="16" y2="21"/>
+      </svg>
+      <span class="blob-power-label">Power<br>Washing</span>
+    </div>
+  </div>
+</section>
+
+<!-- ══ TESTIMONIALS ═══════════════════════════════════════════════════════ -->
+<section class="testimonials">
+  <div class="container" style="max-width:820px;">
+    <h2 class="t-section-h2">Testimonials</h2>
+    <div class="t-wrap">
+      <div class="t-track" id="t1">
+        <div class="t-slide">
+          <p class="t-quote">" CrystalClear did an amazing job on our home. Every window was spotless and streak-free. Will definitely book again. "</p>
+          <p class="t-author">— Sarah M., Austin, TX ★★★★★</p>
+        </div>
+        <div class="t-slide">
+          <p class="t-quote">" They cleaned all the windows on our office building efficiently and professionally. Huge difference in natural light. "</p>
+          <p class="t-author">— James R., Round Rock, TX ★★★★★</p>
+        </div>
+        <div class="t-slide">
+          <p class="t-quote">" Great team, showed up on time, left no mess. Our storefront looks brand new. Highly recommend. "</p>
+          <p class="t-author">— Linda T., Cedar Park, TX ★★★★★</p>
+        </div>
+      </div>
+    </div>
+    <div class="t-dots">
+      <button class="t-dot td1" style="background:#6868c0;"></button>
+      <button class="t-dot td1" style="background:#c8c4e0;"></button>
+      <button class="t-dot td1" style="background:#c8c4e0;"></button>
+    </div>
+  </div>
+</section>
+
+<footer id="site-footer"></footer>
+<div class="phone-bar" id="phone-bar"></div>
+
+<script src="shared.js"></script>
+<script>
+  injectHeader();
+  injectFooter(true);
+  injectPhoneBar();
+  initSlider("t1", "td1");
+</script>
+</body>
+</html>

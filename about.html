@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>About CrystalClear Window Cleaning — Austin, TX</title>
+<link rel="icon" href="favicon.png"/>
+<link rel="stylesheet" href="style.css"/>
+<style>
+.abt-hero { background:#e8eaef; padding:70px 0 60px; }
+.abt-h1 { font-family:'Candal',serif; font-size:3.2rem; color:#1a1a2a; margin-bottom:36px; }
+.abt-cols { display:grid; grid-template-columns:1fr 1fr; gap:50px; }
+.abt-p { font-size:1rem; color:#505060; line-height:1.8; }
+
+/* Wide image — NO play button */
+.abt-wide { background:#e8eaef; padding:0 0 60px; }
+.abt-wide-img { width:100%; height:360px; object-fit:cover; border-radius:16px; display:block; }
+
+/* Our Story */
+.abt-story { background:#e8eaef; padding:40px 0 80px; }
+.abt-story-grid { display:grid; grid-template-columns:auto 1fr; gap:70px; align-items:center; }
+
+/* Circle cluster */
+.abt-circles { position:relative; width:300px; height:320px; flex-shrink:0; }
+.abt-c { position:absolute; border-radius:50%; overflow:hidden; border:5px solid white; box-shadow:0 6px 26px rgba(0,0,0,.11); }
+.abt-c img { width:100%; height:100%; object-fit:cover; display:block; }
+.abt-c1 { width:210px; height:210px; top:0; left:0; }
+.abt-c2 { width:145px; height:145px; bottom:0; right:0; border-width:4px; }
+.abt-c3 { width:100px; height:100px; bottom:30px; left:110px; border-width:4px; }
+
+.abt-story-h2 { font-family:'Candal',serif; font-size:2.6rem; color:#1a1a2a; margin-bottom:22px; }
+.abt-story-p  { font-size:1rem; color:#505060; line-height:1.8; margin-bottom:16px; }
+
+/* What We Do */
+.abt-do { background:#e8eaef; padding:30px 0 80px; }
+.abt-do-h2 { font-family:'Candal',serif; font-size:2.6rem; color:#1a1a2a; margin-bottom:50px; }
+.abt-do-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:40px; text-align:center; }
+.abt-do-blob { width:80px; height:80px; border-radius:50%; display:flex; align-items:center; justify-content:center; margin:0 auto 18px; }
+.abt-do-name { font-family:'Poppins',sans-serif; font-weight:700; font-size:.95rem; color:#1a1a2a; margin-bottom:10px; }
+.abt-do-desc { font-size:.9rem; color:#505060; line-height:1.7; margin-bottom:14px; }
+.abt-do-link { font-family:'Poppins',sans-serif; font-size:.72rem; font-weight:700; color:#6868c0; text-decoration:none; letter-spacing:.12em; text-transform:uppercase; }
+.abt-do-link:hover { color:#4848a0; }
+
+/* Testimonials */
+.abt-test { background:#e8eaef; padding:70px 0 80px; }
+.abt-test-h2 { font-family:'Candal',serif; font-size:2.8rem; color:#1a1a2a; text-align:center; margin-bottom:52px; }
+
+@media(max-width:767px){
+  .abt-h1{font-size:2.2rem;}
+  .abt-cols{grid-template-columns:1fr;}
+  .abt-story-grid{grid-template-columns:1fr;}
+  .abt-circles{width:260px;height:280px;margin:0 auto 40px;}
+  .abt-c1{width:180px;height:180px;}
+  .abt-c2{width:120px;height:120px;}
+  .abt-c3{width:85px;height:85px;left:90px;}
+  .abt-do-grid{grid-template-columns:1fr;gap:28px;}
+  .abt-story-h2{font-size:2rem;}
+  .abt-wide-img{height:220px;}
+}
+</style>
+</head>
+<body>
+<header id="site-header"></header>
+
+<section class="abt-hero">
+<div class="container">
+  <h1 class="abt-h1">About Us</h1>
+  <div class="abt-cols">
+    <p class="abt-p">CrystalClear Window Cleaning provides professional window cleaning services for homes and businesses throughout the Austin area. Since 2016, we've focused on delivering streak-free glass, safe work practices, and reliable scheduling for both residential and commercial properties. Our team treats every property with care, working efficiently to minimize disruption while delivering consistent, high-quality results.</p>
+    <p class="abt-p">We use modern tools and purified water systems to remove dirt, hard water stains, and buildup that regular cleaning can't address. Whether it's a single-family home, a storefront, or a multi-story building, we apply the same professional standards to every job. Our technicians follow OSHA safety guidelines and are fully insured and bonded, giving our clients confidence in both the quality of work and the safety of every project.</p>
+  </div>
+</div>
+</section>
+
+<!-- Wide image — NO play button -->
+<section class="abt-wide">
+<div class="container">
+  <img src="images/a2.jpg" alt="CrystalClear team at work" class="abt-wide-img"/>
+</div>
+</section>
+
+<!-- Our Story -->
+<section class="abt-story">
+<div class="container">
+<div class="abt-story-grid">
+
+  <!-- Circle cluster -->
+  <div class="abt-circles">
+    <div class="abt-c abt-c1"><img src="images/a1.jpg" alt="Technician with van"/></div>
+    <div class="abt-c abt-c2"><img src="images/a4.jpg" alt="Window cleaning detail"/></div>
+    <div class="abt-c abt-c3"><img src="images/a3.jpg" alt="Professional equipment"/></div>
+  </div>
+
+  <!-- Text -->
+  <div>
+    <h2 class="abt-story-h2">Our Story</h2>
+    <p class="abt-story-p">CrystalClear Window Cleaning was founded in 2016 with a simple goal: provide reliable, professional window cleaning that homeowners and business owners can count on. Starting with residential homes in Austin, we expanded our services to include commercial properties, high-rise buildings, and specialty cleaning as our team and reputation grew.</p>
+    <p class="abt-story-p">Every job we take on follows the same standards — proper equipment, trained technicians, safe practices, and a commitment to leaving every window spotless. We serve Austin, Round Rock, Cedar Park, Pflugerville, and nearby communities across Travis and Williamson counties.</p>
+    <a href="contact.html" class="btn-text">Learn More →</a>
+  </div>
+
+</div>
+</div>
+</section>
+
+<!-- What We Do -->
+<section class="abt-do">
+<div class="container">
+  <h2 class="abt-do-h2">What We Do</h2>
+  <div class="abt-do-grid">
+    <div>
+      <div class="abt-do-blob blob-pink">
+        <svg width="36" height="36" fill="none" stroke="white" stroke-width="1.8" viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+      </div>
+      <p class="abt-do-name">Residential Window Cleaning</p>
+      <p class="abt-do-desc">Professional cleaning for home windows, leaving glass streak-free and bright.</p>
+      <a href="services.html#residential" class="abt-do-link">Book Now</a>
+    </div>
+    <div>
+      <div class="abt-do-blob blob-purple">
+        <svg width="36" height="36" fill="none" stroke="white" stroke-width="1.8" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="18" rx="2"/><line x1="8" y1="3" x2="8" y2="21"/><line x1="16" y1="3" x2="16" y2="21"/></svg>
+      </div>
+      <p class="abt-do-name">Commercial Window Cleaning</p>
+      <p class="abt-do-desc">Reliable service for offices, retail storefronts, and commercial buildings.</p>
+      <a href="services.html#commercial" class="abt-do-link">Book Now</a>
+    </div>
+    <div>
+      <div class="abt-do-blob blob-orange">
+        <svg width="36" height="36" fill="none" stroke="white" stroke-width="1.8" viewBox="0 0 24 24"><rect x="4" y="2" width="16" height="20" rx="1"/><line x1="9" y1="2" x2="9" y2="22"/><line x1="15" y1="2" x2="15" y2="22"/></svg>
+      </div>
+      <p class="abt-do-name">High-Rise Window Cleaning</p>
+      <p class="abt-do-desc">Safe and professional window cleaning for multi-story buildings and tall structures.</p>
+      <a href="services.html#highrise" class="abt-do-link">Book Now</a>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- Testimonials -->
+<section class="abt-test">
+<div class="container" style="max-width:820px;">
+  <h2 class="abt-test-h2">Testimonials</h2>
+  <div class="t-wrap">
+    <div class="t-track" id="at">
+      <div class="t-slide"><p class="t-quote">" CrystalClear did an amazing job on our home. Every window was spotless and streak-free. Will definitely book again. "</p><p class="t-author">— Sarah M., Austin, TX ★★★★★</p></div>
+      <div class="t-slide"><p class="t-quote">" They cleaned all the windows on our office building efficiently and professionally. Huge difference in natural light. "</p><p class="t-author">— James R., Round Rock, TX ★★★★★</p></div>
+      <div class="t-slide"><p class="t-quote">" Great team, showed up on time, left no mess. Our storefront looks brand new. Highly recommend. "</p><p class="t-author">— Linda T., Cedar Park, TX ★★★★★</p></div>
+    </div>
+  </div>
+  <div class="t-dots">
+    <button class="t-dot atd" style="background:#6868c0;"></button>
+    <button class="t-dot atd" style="background:#c8c4e0;"></button>
+    <button class="t-dot atd" style="background:#c8c4e0;"></button>
+  </div>
+</div>
+</section>
+
+<footer id="site-footer"></footer>
+<div class="phone-bar" id="phone-bar"></div>
+<script src="shared.js"></script>
+<script>injectHeader();injectFooter(true);injectPhoneBar();initSlider("at","atd");</script>
+</body>
+</html>
